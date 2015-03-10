@@ -47,3 +47,9 @@ This page has two parts:
 * Java with Spring for backend  
 * May be hosted on another server  
 
+**Group Prototypes**  
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/Prototypes/Picture1.jpg)
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/Prototypes/Picture2.jpg)
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/Prototypes/Picture3.jpg)
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/Prototypes/Picture4.jpg)
+
