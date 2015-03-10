@@ -37,6 +37,7 @@ This page has two parts:
 * User management interface (add/remove users)  
 * Ability to add special constraints on classes  
 * Possibly e-mail notifications  
+
 *Technical*  
 * Hosted on a Tomcat web server (people.uic.edu)  
 * MySQL for the database   
