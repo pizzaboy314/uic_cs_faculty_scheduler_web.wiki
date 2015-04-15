@@ -66,28 +66,12 @@ You must also report:
 * A report and analysis of the results of the alpha release testing, along the three criteria listed in the section above
 
 *Tasks to Complete*  
-* Add a course to the schedule
-* Duplicate the course, relocate
-* Remove the course
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Alpha%20Release%20Stuff/firsthalf.png)
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Alpha%20Release%20Stuff/secondhalf.png)
 
 *Interview Questions*  
-Task 1:  
-* Was finding the Schedule Page easy?
-* Was adding a course to the Schedule intuitive?
-* Would it help to have signifiers for dragging/dropping a course?  
-
-Task 2:  
-* Do you think a single click is a good method for duplicating course?
-* Should the single do something else?
-* Did you find it easy to modify the course after it has been placed?  
-
-Task 3  
-* Do you think a right click is good method for removing a course from the schedule?  
-
-Other questions  
-* Do you think we structure the tabs properly?
-* Can you tell that it is a tool for scheduling?
-* Is it obvious what each page is for?
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Alpha%20Release%20Stuff/QuestionairefirstHalf.png)
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Alpha%20Release%20Stuff/Questionaire2ndHalf.png)
 
 **Results/Analysis**  
 
