@@ -93,9 +93,9 @@ Other questions
 
 *Task 1:*    
 To complete the first task, the user had to log in (we provided username and password), find the Tools page, find the Schedule Page, then locate the list of courses and drag a course to the calendar.  
-login page  
-tools nav  
-schedule page  
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Alpha%20Release%20Stuff/LoginPage.png)
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Alpha%20Release%20Stuff/ToolsNav.png)
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Alpha%20Release%20Stuff/SchedulePage.png)
 
 Analysis:  
 Majority of the testers found it difficult to locate the Schedule page because it is hidden under the Tools tab. Naming the page Tools was not obvious. 
