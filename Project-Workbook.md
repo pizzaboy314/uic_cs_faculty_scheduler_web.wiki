@@ -59,6 +59,7 @@ The report should include:
 * The layers completed
 * Current screenshots
 * A brief section explaining what you wanted to do but weren't able to accomplish, and why
+
 You must also report:  
 * The tasks you used for testing
 * The questionnaire or interview questions
@@ -74,17 +75,69 @@ Task 1:
 * Was finding the Schedule Page easy?
 * Was adding a course to the Schedule intuitive?
 * Would it help to have signifiers for dragging/dropping a course?  
+
 Task 2:  
 * Do you think a single click is a good method for duplicating course?
 * Should the single do something else?
 * Did you find it easy to modify the course after it has been placed?  
+
 Task 3  
 * Do you think a right click is good method for removing a course from the schedule?  
+
 Other questions  
 * Do you think we structure the tabs properly?
 * Can you tell that it is a tool for scheduling?
 * Is it obvious what each page is for?
 
+**Results/Analysis**  
 
+*Task 1:*    
+To complete the first task, the user had to log in (we provided username and password), find the Tools page, find the Schedule Page, then locate the list of courses and drag a course to the calendar.  
+login page  
+tools nav  
+schedule page  
+
+Analysis:  
+Majority of the testers found it difficult to locate the Schedule page because it is hidden under the Tools tab. Naming the page Tools was not obvious. 
+Majority of users also did not find using the scheduler intuitive. There was not enough signifiers to imply how to drag/drop courses.
+
+Feedback/Suggestions:  
+The Schedule Page should be the first thing the user sees when logging in. There should a tab for the Scheduler should be to the far left in the list of tabs.
+Adding signifiers and enough information on teaching the users how to use the scheduler.
+Change the color of the UIC logo (the home button) to a less saturated color so that it doesn’t distract the user when using the other page.
+
+*Task 2:*  
+To complete the second task, the user needed to single a course and drag it to its proper slot.  
+single click add course  
+
+Analysis:  
+No users found it easy to this task because there were no instructions on how to complete it. After knowing how to use it, users didn’t find it useful and prefer the single click to do something else, like pop out course information.
+
+Feedback/Suggestions:  
+Single click should show course info via a pop out or tooltip(window).  
+course info  
+
+*Task 3:*  
+To complete this task, the user must right on a course in the calendar and they would be prompt with a confirm message for removing a course.  
+remove course  
+
+Analysis:  
+The user found this easy (after being told how to use it), but there were conflicts with the browser. A right click also displays a menu not relating to the Schedule, so it would confuse the user.  
+remove course conflict  
+
+Feedback/Suggestions:  
+Build a trashcan to dump course not needed into.   
+
+Other Feedback/Suggestions:  
+* Implement a Add Course and Instruction tool
+* Provide more signifiers
+* Course page static side menu
+* Block out certain for special course and special events (Grad courses, Special lectures)
+* Add search icon on filter (magnifying glass)
+
+*Goals Not Completed:*  
+* Saving the schedule – We wanted the user to have an option of saving the current schedule. FullCalender’s API is difficult to use and it wouldn’t allow us to add to the database from the schedule, so we weren’t able to implement it in time. (Shanon add more if needed)
+* Search/Filter – We wanted the user to be able to search and filter out course on the Schedule page. We're still figuring out how to write small JQuery scripts in the page to do this.
+* Displaying course information – When a course is added to the schedule, we wanted to display its information via popout or tooltip. 
 
 
