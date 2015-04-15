@@ -59,7 +59,6 @@ The report should include:
 * The layers completed
 * Current screenshots
 * A brief section explaining what you wanted to do but weren't able to accomplish, and why
-
 You must also report:  
 * The tasks you used for testing
 * The questionnaire or interview questions
@@ -70,17 +69,17 @@ You must also report:
 * Duplicate the course, relocate
 * Remove the course
 
-**Interview Questions**  
+*Interview Questions*  
 Task 1:  
 * Was finding the Schedule Page easy?
 * Was adding a course to the Schedule intuitive?
-* Would it help to have signifiers for dragging/dropping a course?
+* Would it help to have signifiers for dragging/dropping a course?  
 Task 2:  
 * Do you think a single click is a good method for duplicating course?
 * Should the single do something else?
-* Did you find it easy to modify the course after it has been placed?
+* Did you find it easy to modify the course after it has been placed?  
 Task 3  
-* Do you think a right click is good method for removing a course from the schedule?
+* Do you think a right click is good method for removing a course from the schedule?  
 Other questions  
 * Do you think we structure the tabs properly?
 * Can you tell that it is a tool for scheduling?
