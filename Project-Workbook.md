@@ -114,14 +114,14 @@ Build a trashcan to dump course not needed into.
 
 Other Feedback/Suggestions:  
 * Implement a Add Course and Instruction tool
-* Provide more signifiers
+* Provide more signifiers 
 * Course page static side menu
 * Block out certain for special course and special events (Grad courses, Special lectures)
 * Add search icon on filter (magnifying glass)
 
 *Goals Not Completed:*  
-* Saving the schedule – We wanted the user to have an option of saving the current schedule. FullCalender’s API is difficult to use and it wouldn’t allow us to add to the database from the schedule, so we weren’t able to implement it in time. (Shanon add more if needed)
+* Saving the schedule – We wanted the user to have an option of saving the current schedule. FullCalendar’s API is difficult to use and it wouldn’t allow us to add to the database from the schedule, so we weren’t able to implement it in time. Also, FullCalendar's save examples are in PHP, which makes things harder to translate.
 * Search/Filter – We wanted the user to be able to search and filter out course on the Schedule page. We're still figuring out how to write small JQuery scripts in the page to do this.
-* Displaying course information – When a course is added to the schedule, we wanted to display its information via popout or tooltip. 
+* Displaying course information – When a course is added to the schedule, we wanted to display its information via popup or tooltip. 
 
 
