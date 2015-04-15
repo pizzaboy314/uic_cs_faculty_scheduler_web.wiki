@@ -53,13 +53,13 @@ This page has two parts:
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/Prototypes/Picture3.jpg)
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/Prototypes/Picture4.jpg)
 
-**Alpha Release Results**
-The report should include:
+**Alpha Release Results**  
+The report should include:  
 * The layers completed
 * Current screenshots
 * A brief section explaining what you wanted to do but weren't able to accomplish, and why
 
-You must also report: 
+You must also report:  
 * The tasks you used for testing
 * The questionnaire or interview questions
 * A report and analysis of the results of the alpha release testing, along the three criteria listed in the section above
