@@ -48,10 +48,10 @@ This page has two parts:
 * May be hosted on another server  
 
 **Group Prototypes**  
-![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/Prototypes/Picture1.jpg)
-![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/Prototypes/Picture2.jpg)
-![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/Prototypes/Picture3.jpg)
-![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/Prototypes/Picture4.jpg)
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Prototypes/Picture1.jpg)
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Prototypes/Picture2.jpg)
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Prototypes/Picture3.jpg)
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Prototypes/Picture4.jpg)
 
 **Alpha Release Results**  
 *Requirements*  
@@ -108,7 +108,7 @@ Change the color of the UIC logo (the home button) to a less saturated color so 
 
 *Task 2:*  
 To complete the second task, the user needed to single a course and drag it to its proper slot.  
-single click add course  
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Alpha%20Release%20Stuff/SingleClickAddCourse.png)
 
 Analysis:  
 No users found it easy to this task because there were no instructions on how to complete it. After knowing how to use it, users didn’t find it useful and prefer the single click to do something else, like pop out course information.
@@ -119,11 +119,11 @@ course info
 
 *Task 3:*  
 To complete this task, the user must right on a course in the calendar and they would be prompt with a confirm message for removing a course.  
-remove course  
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Alpha%20Release%20Stuff/RemoveCourse.png)
 
 Analysis:  
 The user found this easy (after being told how to use it), but there were conflicts with the browser. A right click also displays a menu not relating to the Schedule, so it would confuse the user.  
-remove course conflict  
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Alpha%20Release%20Stuff/RemoveCourseConflict.png) 
 
 Feedback/Suggestions:  
 Build a trashcan to dump course not needed into.   
