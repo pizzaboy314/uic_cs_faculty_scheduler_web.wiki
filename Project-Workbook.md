@@ -54,6 +54,8 @@ This page has two parts:
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Prototypes/Picture4.jpg)
 
 **Alpha Release Results**  
+**Current Screenshots**
+
 *Requirements*  
 The report should include:  
 * The layers completed
