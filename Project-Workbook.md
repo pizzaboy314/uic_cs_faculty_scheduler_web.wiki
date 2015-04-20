@@ -59,6 +59,8 @@ This page has two parts:
 
 **Current Screenshots**
 
+***What's Completed So Far*
+
 *Requirements*  
 The report should include:  
 * The layers completed
