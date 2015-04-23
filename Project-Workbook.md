@@ -59,7 +59,7 @@ This page has two parts:
 
 **Current Screenshots**
 
-***What's Completed So Far*
+**What's Completed So Far**
 
 *Requirements*  
 The report should include:  
@@ -130,5 +130,7 @@ Other Feedback/Suggestions:
 * Saving the schedule – We wanted the user to have an option of saving the current schedule. FullCalendar’s API is difficult to use and it wouldn’t allow us to add to the database from the schedule, so we weren’t able to implement it in time. Also, FullCalendar's save examples are in PHP, which makes things harder to translate.
 * Search/Filter – We wanted the user to be able to search and filter out course on the Schedule page. We're still figuring out how to write small JQuery scripts in the page to do this.
 * Displaying course information – When a course is added to the schedule, we wanted to display its information via popup or tooltip. 
+
+**Beta Release**
 
 
