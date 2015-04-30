@@ -55,7 +55,7 @@ This page has two parts:
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Prototypes/Picture4.jpg)
 
 **Client Feedback/Suggestions:**
-All current aspects of the project completed are done correctly (weekly grid, drag and drop feature). Suggestions were to add more information to the Courses page(see below) ( the number of sections for each course, the instructor, etc.). 
+All current aspects of the project completed are done correctly (weekly grid, drag and drop feature). Suggestions were to add more information to the Courses page(see below). Each course should show the number of sections, the instructor, and etc.
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Beta%20Release%20Stuff/courses.png) 
 Another suggestion was to display course information on courses dragged into the schedule via popout or tooltip (i.e. displaying the course name, credit hours, instructor, etc.).
 Lastly, there should be a listing of all the schedule courses on website. This list is given to the administration for approval and faculty and staff will be able view for the semester. 
