@@ -133,7 +133,7 @@ Other Feedback/Suggestions:
 
 **Beta Release**
 
-* Layers Completed *
+*Layers Completed*
 * Weekly grid view for scheduling course with FullCalendar 
 * Drag/Drop courses to schedule feature
 * Color coded courses
@@ -143,7 +143,7 @@ Other Feedback/Suggestions:
 
 *Current Screen Shots*
 
-*The home page. When users access the site, this what they will see.
+* The home page. When users access the site, this what they will see.
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Beta%20Release%20Stuff/without.png) 
 
 * Switch Semester button with confirmation. When the user switches the semester, they have the option of Fall or Spring.
