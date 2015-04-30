@@ -26,6 +26,7 @@ This page has two parts:
 * Based on the data stored in each user page (including teaching picks), this page will show the classes currently set to be offered, and can semi-randomly generate a teaching roster for said classes  
 * The back-end for this generation will use instructor load data, their course picks, and random numbers to try and satisfy all requirements with no conflicts  
 
+**Use Cases**
 
 **Specifications**  
 *Functional*  
@@ -57,20 +58,14 @@ This page has two parts:
 
 **Alpha Release Results**  
 
-**Current Screenshots**
+*Current Screenshots*
+*(see screen shots below)
 
 **What's Completed So Far**
-
-*Requirements*  
-The report should include:  
-* The layers completed
-* Current screenshots
-* A brief section explaining what you wanted to do but weren't able to accomplish, and why
-
-You must also report:  
-* The tasks you used for testing
-* The questionnaire or interview questions
-* A report and analysis of the results of the alpha release testing, along the three criteria listed in the section above
+* Weekly grid view for scheduling course with FullCalendar 
+* Drag/Drop courses to schedule feature
+* Remove a course option
+* Duplicate course
 
 *Tasks to Complete*  
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Alpha%20Release%20Stuff/firsthalf.png)
@@ -142,7 +137,6 @@ Other Feedback/Suggestions:
 * Clearing the schedule option
 
 *Current Screen Shots*
-
 * The home page. When users access the site, this what they will see.
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Beta%20Release%20Stuff/without.png) 
 
@@ -165,5 +159,5 @@ Other Feedback/Suggestions:
 
 *State of Project*
 
-
 *Beta Testing Results*
+*(Shanon please scan or type up your notes)
