@@ -54,18 +54,26 @@ This page has two parts:
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Prototypes/Picture3.jpg)
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Prototypes/Picture4.jpg)
 
-**Client Feedback/Suggestions**
+**Client Feedback/Suggestions:**
+All current aspects of the project completed are done correctly (weekly grid, drag and drop feature). Suggestions were to add more information to the Courses page ( the number of sections for each course, the instructor, etc.). 
+*(Add screenshot of course page here)
+Another suggestion was to display course information on courses dragged into the schedule via popout or tooltip. 
 
-**Alpha Release Results**  
+**Alpha Release Results** 
 
-*Current Screenshots*
-*(see screen shots below)
-
-**What's Completed So Far**
-* Weekly grid view for scheduling course with FullCalendar 
+*State of Project: Layers Completed*
+* Weekly grid display for scheduling course (Monday - Friday)
 * Drag/Drop courses to schedule feature
 * Remove a course option
 * Duplicate course
+
+*Current Screenshots*
+* (see screen shots below)
+
+*State of Project: Goals Not Completed:*  
+* Saving the schedule – We wanted the user to have an option of saving the current schedule. FullCalendar’s API is difficult to use and it wouldn’t allow us to add to the database from the schedule, so we weren’t able to implement it in time. Also, FullCalendar's save examples are in PHP, which makes things harder to translate.
+* Search/Filter – We wanted the user to be able to search and filter out course on the Schedule page. We're still figuring out how to write small JQuery scripts in the page to do this.
+* Displaying course information – When a course is added to the schedule, we wanted to display its information via popup or tooltip. 
 
 *Tasks to Complete*  
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Alpha%20Release%20Stuff/firsthalf.png)
@@ -121,15 +129,11 @@ Other Feedback/Suggestions:
 * Block out certain for special course and special events (Grad courses, Special lectures)
 * Add search icon on filter (magnifying glass)
 
-*Goals Not Completed:*  
-* Saving the schedule – We wanted the user to have an option of saving the current schedule. FullCalendar’s API is difficult to use and it wouldn’t allow us to add to the database from the schedule, so we weren’t able to implement it in time. Also, FullCalendar's save examples are in PHP, which makes things harder to translate.
-* Search/Filter – We wanted the user to be able to search and filter out course on the Schedule page. We're still figuring out how to write small JQuery scripts in the page to do this.
-* Displaying course information – When a course is added to the schedule, we wanted to display its information via popup or tooltip. 
 
 **Beta Release**
 
-*Layers Completed*
-* Weekly grid view for scheduling course with FullCalendar 
+*State of Project: Layers Completed*
+* Weekly grid display for scheduling course (Monday - Friday)
 * Drag/Drop courses to schedule feature
 * Color coded courses
 * Saving the state of schedule and switching semesters 
@@ -157,7 +161,7 @@ Other Feedback/Suggestions:
 
 * Right Click for course information. For users to edit or remove courses, they would right click.
 
-*State of Project*
+*State of Project: Goals Not Completed:*  
 
 *Beta Testing Results*
-*(Shanon please scan or type up your notes)
+* (Shanon please scan or type up your notes)
