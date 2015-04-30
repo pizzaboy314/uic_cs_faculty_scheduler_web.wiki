@@ -56,7 +56,9 @@ This page has two parts:
 
 **Client Feedback/Suggestions:**
 All current aspects of the project completed are done correctly (weekly grid, drag and drop feature). Suggestions were to add more information to the Courses page ( the number of sections for each course, the instructor, etc.). 
-* (Add screenshot of course page here)
+
+*(Add screenshot of course page here)
+
 Another suggestion was to display course information on courses dragged into the schedule via popout or tooltip (i.e. displaying the course name, credit hours, insturctor, etc.).
 Lastly, there should be a listing of all the schedule courses on website. This list is given to the administration for approval and faculty and staff will be able view for the semester. 
 
