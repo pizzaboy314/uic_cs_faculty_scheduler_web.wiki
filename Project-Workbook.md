@@ -56,8 +56,9 @@ This page has two parts:
 
 **Client Feedback/Suggestions:**
 All current aspects of the project completed are done correctly (weekly grid, drag and drop feature). Suggestions were to add more information to the Courses page ( the number of sections for each course, the instructor, etc.). 
-*(Add screenshot of course page here)
-Another suggestion was to display course information on courses dragged into the schedule via popout or tooltip. 
+* (Add screenshot of course page here)
+Another suggestion was to display course information on courses dragged into the schedule via popout or tooltip (i.e. displaying the course name, credit hours, insturctor, etc.).
+Lastly, there should be a listing of all the schedule courses on website. This list is given to the administration for approval and faculty and staff will be able view for the semester. 
 
 **Alpha Release Results** 
 
@@ -129,7 +130,6 @@ Other Feedback/Suggestions:
 * Block out certain for special course and special events (Grad courses, Special lectures)
 * Add search icon on filter (magnifying glass)
 
-
 **Beta Release**
 
 *State of Project: Layers Completed*
@@ -156,12 +156,16 @@ Other Feedback/Suggestions:
 * User also have and option of clearing the current schedule.
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Beta%20Release%20Stuff/clearconfirm.png)
 
-* Mouse Over. This is for users to see the name of courses in list.
+* Mouse Over. This is for users to see the name of courses in the list.
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Beta%20Release%20Stuff/mouseover.png)
 
 * Right Click for course information. For users to edit or remove courses, they would right click.
+* (updated screenshot needed)
 
 *State of Project: Goals Not Completed:*  
+* Search/Filter – We wanted the user to be able to search and filter out course on the Schedule page. We're still figuring out how to write small JQuery scripts in the page to do this.
+* Sections - (Bryan please elaborate)
+* Course listing - there should be a listing of all the schedule courses on website. This list is given to the administration for approval and faculty and staff will be able view for the semester. 
 
 *Beta Testing Results*
 * (Shanon please scan or type up your notes)
