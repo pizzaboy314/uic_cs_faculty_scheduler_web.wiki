@@ -149,6 +149,7 @@ Other Feedback/Suggestions:
 * Spring Semester.
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Beta%20Release%20Stuff/spring.png) 
 
-
+* User also have and option of clearing the current schedule.
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Beta%20Release%20Stuff/clearconfirm.png)
 
 *State of Project*
