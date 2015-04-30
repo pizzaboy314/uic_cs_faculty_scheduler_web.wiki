@@ -136,7 +136,19 @@ Other Feedback/Suggestions:
 *Layers Completed*
 
 *Current Screen Shots*
-The home page. When users access the site, this what they will see.
+
+*The home page. When users access the site, this what they will see.
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Beta%20Release%20Stuff/without.png) 
+
+* Switch Semester button with confirmation. When the user switches the semester, they have the option of Fall or Spring.
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Beta%20Release%20Stuff/switchconfirm.png) 
+
+* Fall Semester.
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Beta%20Release%20Stuff/fall.png) 
+
+* Spring Semester.
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Beta%20Release%20Stuff/spring.png) 
+
+
 
 *State of Project*
