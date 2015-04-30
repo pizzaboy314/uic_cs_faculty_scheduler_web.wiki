@@ -133,7 +133,13 @@ Other Feedback/Suggestions:
 
 **Beta Release**
 
-*Layers Completed*
+* Layers Completed *
+* Weekly grid view for scheduling course with FullCalendar 
+* Drag/Drop courses to schedule feature
+* Color coded courses
+* Saving the state of schedule and switching semesters 
+* Remove a course option
+* Clearing the schedule option
 
 *Current Screen Shots*
 
@@ -152,4 +158,12 @@ Other Feedback/Suggestions:
 * User also have and option of clearing the current schedule.
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Beta%20Release%20Stuff/clearconfirm.png)
 
+* Mouse Over. This is for users to see the name of courses in list.
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Beta%20Release%20Stuff/mouseover.png)
+
+* Right Click for course information. For users to edit or remove courses, they would right click.
+
 *State of Project*
+
+
+*Beta Testing Results*
