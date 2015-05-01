@@ -202,7 +202,7 @@ NOTES: Unexpecting ghosting effect
   Time on task: 20  
 NOTES: Unexpecting ghosting effect, expected the  15 min intervals for properly setting end times on T/Th  
 
-- Clear All   
+Clear All   
 - Tester 1  
   Error count: 0  
   Time on task: 2  
