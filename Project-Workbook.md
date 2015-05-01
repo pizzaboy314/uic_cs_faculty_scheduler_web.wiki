@@ -195,7 +195,9 @@ Lastly, there should be a listing of all the schedule courses on website. This l
 ## Beta Testing Results
 Error criteria: Dropping of a course and unexpected result as well as mistakes  
 **Tasks** 
-Schedule a CS 211 section at 11   
+
+* Schedule a CS 211 section at 11 
+  
 - Tester 1  
   Error count: 3  
   Time on task: 20  
@@ -211,7 +213,8 @@ NOTES:
   Time on task: 15  
 NOTES:   
 
-Schedule a 500 level class on Tuesday/Thursday   
+* Schedule a 500 level class on Tuesday/Thursday   
+
 - Tester 1  
   Error count: 0  
   Time on task: 10  
@@ -227,7 +230,8 @@ NOTES: Unexpecting ghosting effect
   Time on task: 20  
 NOTES: Unexpecting ghosting effect, expected the  15 min intervals for properly setting end times on T/Th  
 
-Clear All   
+* Clear All   
+
 - Tester 1  
   Error count: 0  
   Time on task: 2  
