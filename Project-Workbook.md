@@ -1,12 +1,12 @@
-**Team Members:**  
+## Team Members:
 Bryan Spahr: backend code, SQL, user management logic, classes information logic  
 Shanon Mathai: frontend code, web/form layout  
 Amber Moore: frontend code, calendar implementation  
 
-**Client:**  
+## Client: 
   Professor Troy, who in charge of choosing which CS professors teach each class every semester for the following semester. We chose this project as a potentially viable solution to this manual task by choosing professors using a web application. Bryan did some undergraduate research the previous semester by writing a Java GUI application to attempt to schedule CS professors for their respective classes. This semester’s web application will be a fulfillment of that project by making a fully functional web application that will accomplish all of Professor Troy’s needs.   
 
-**Requirements:**  
+## Requirements:
 *User Page*  
 * Every instructor will have a user page containing their data  
 * Every instructor will be able to edit their own data, with Troy as super admin  
@@ -26,7 +26,7 @@ This page has two parts:
 * Based on the data stored in each user page (including teaching picks), this page will show the classes currently set to be offered, and can semi-randomly generate a teaching roster for said classes  
 * The back-end for this generation will use instructor load data, their course picks, and random numbers to try and satisfy all requirements with no conflicts  
 
-**Use Cases**
+## Use Cases
 
 **Specifications**  
 *Functional*  
@@ -48,7 +48,7 @@ This page has two parts:
 * Java with Spring for backend  
 * May be hosted on another server  
 
-**Individual and Group Prototypes**  
+## Individual and Group Prototypes
 **Bryan's**
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Prototypes/Individual/IMG_3612.JPG)
 
@@ -68,7 +68,7 @@ This page has two parts:
 
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Prototypes/Individual/pt3.png)
 
-*Final Protoypes**
+**Final Protoypes**
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Prototypes/Picture1.jpg)
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Prototypes/Picture2.jpg)
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Prototypes/Picture3.jpg)
@@ -78,7 +78,7 @@ This page has two parts:
 All current aspects of the project drawn in the prototype (weekly grid, drag and drop feature) were correct as required. Suggestions were to add more information to the Courses page. Each course should show the number of sections, the instructor, and etc via table.
 There should be a listing of all the schedule courses on website. This list is given to the administration for approval and faculty and staff will be able view for the semester. 
 
-**Alpha Release Results** 
+## Alpha Release Results 
 
 *State of Project: Layers Completed*
 * Weekly grid display for scheduling course (Monday - Friday)
@@ -155,9 +155,9 @@ Another suggestion was to display course information on courses dragged into the
 Lastly, there should be a listing of all the schedule courses on website. This list is given to the administration for approval and faculty and staff will be able view for the semester. 
 
 
-**Beta Release**
+## Beta Release
 
-*State of Project: Layers Completed*
+**State of Project: Layers Completed**
 * Weekly grid display for scheduling course (Monday - Friday)
 * Drag/Drop courses to schedule feature
 * Color coded courses
@@ -165,7 +165,7 @@ Lastly, there should be a listing of all the schedule courses on website. This l
 * Remove a course option
 * Clearing the schedule option
 
-*Current Screen Shots*
+**Current Screenshots**
 * The home page. When users access the site, this what they will see.
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Beta%20Release%20Stuff/without.png) 
 
@@ -187,13 +187,13 @@ Lastly, there should be a listing of all the schedule courses on website. This l
 * Right Click for course information. For users to edit or remove courses, they would right click.
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Beta%20Release%20Stuff/rightclick.png)
 
-*State of Project: Goals Not Completed:*  
+**State of Project: Goals Not Completed:**  
 * Search/Filter – We wanted the user to be able to search and filter out course on the Schedule page. We're still figuring out how to write small JQuery scripts in the page to do this.
 * Sections - Coming soon to a theater near you
 * Course listing - there should be a listing of all the schedule courses on website. This list is given to the administration for approval and faculty and staff will be able view for the semester. 
 
-*Beta Testing Results*
-Error criteria: Dropping of a course and unexpected result as well as mistakes  
+## Beta Testing Results
+* Error criteria: Dropping of a course and unexpected result as well as mistakes  
 ## Tasks  
 Schedule a CS 211 section at 11   
 - Tester 1  
