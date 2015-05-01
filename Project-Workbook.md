@@ -27,8 +27,9 @@ This page has two parts:
 * The back-end for this generation will use instructor load data, their course picks, and random numbers to try and satisfy all requirements with no conflicts  
 
 ## Use Cases
+* (Tables added here)
 
-**Specifications**  
+## Specifications  
 *Functional*  
 * Web application  
 * Easy to use menu on every page  
