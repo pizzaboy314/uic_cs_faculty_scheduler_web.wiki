@@ -49,15 +49,19 @@ This page has two parts:
 * May be hosted on another server  
 
 **Individual and Group Prototypes**  
-Bryan's
+**Bryan's**
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Prototypes/Individual/IMG_3612.JPG)
 
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Prototypes/Individual/IMG_3613.JPG)
 
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Prototypes/Individual/IMG_3614.JPG)
 
-Shanon's
-Amber's
+**Shanon's**
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Prototypes/Individual/Image (2).jpg)
+
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Prototypes/Individual/Image (3).jpg)
+
+**Amber's**
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Prototypes/Picture1.jpg)
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Prototypes/Picture2.jpg)
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Prototypes/Picture3.jpg)
