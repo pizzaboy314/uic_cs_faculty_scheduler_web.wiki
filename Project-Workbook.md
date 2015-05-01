@@ -248,9 +248,10 @@ NOTES:
   Time on task: 5  
 NOTES: Didn't notice the button quickly
 
-**NOTE TO SELF(Add chart comparing Alpha/Beta)**
-- Add chart 
+**NOTE TO SELF (Amber)**
+- Add chart comparing Alpha/Beta
 - Specifications update
+
 ## Public Release
 
 
