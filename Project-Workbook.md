@@ -164,8 +164,8 @@ Other Feedback/Suggestions:
 
 *State of Project: Goals Not Completed:*  
 * Search/Filter – We wanted the user to be able to search and filter out course on the Schedule page. We're still figuring out how to write small JQuery scripts in the page to do this.
-* Sections - (Bryan please elaborate)
+* Sections - Coming soon to a theater near you
 * Course listing - there should be a listing of all the schedule courses on website. This list is given to the administration for approval and faculty and staff will be able view for the semester. 
 
 *Beta Testing Results*
-* (Shanon please scan or type up your notes)
+* Coming soon to a theater near you
