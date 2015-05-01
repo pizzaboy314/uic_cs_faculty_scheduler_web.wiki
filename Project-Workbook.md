@@ -193,8 +193,8 @@ Lastly, there should be a listing of all the schedule courses on website. This l
 * Course listing - there should be a listing of all the schedule courses on website. This list is given to the administration for approval and faculty and staff will be able view for the semester. 
 
 ## Beta Testing Results
-* Error criteria: Dropping of a course and unexpected result as well as mistakes  
-## Tasks  
+Error criteria: Dropping of a course and unexpected result as well as mistakes  
+**Tasks** 
 Schedule a CS 211 section at 11   
 - Tester 1  
   Error count: 3  
