@@ -69,7 +69,7 @@ This page has two parts:
 
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Prototypes/Individual/pt3.png)
 
-**Final Protoypes**
+**Final Prototypes**
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Prototypes/Picture1.jpg)
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Prototypes/Picture2.jpg)
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Prototypes/Picture3.jpg)
@@ -81,16 +81,16 @@ There should be a listing of all the schedule courses on website. This list is g
 
 ## Alpha Release Results 
 
-*State of Project: Layers Completed*
+**State of Project: Layers Completed**
 * Weekly grid display for scheduling course (Monday - Friday)
 * Drag/Drop courses to schedule feature
 * Remove a course option
 * Duplicate course
 
-*Current Screenshots*
+**Current Screenshots**
 * (see screen shots below)
 
-*State of Project: Goals Not Completed:*  
+**State of Project: Goals Not Completed:**  
 * Saving the schedule – We wanted the user to have an option of saving the current schedule. FullCalendar’s API is difficult to use and it wouldn’t allow us to add to the database from the schedule, so we weren’t able to implement it in time. Also, FullCalendar's save examples are in PHP, which makes things harder to translate.
 * Search/Filter – We wanted the user to be able to search and filter out course on the Schedule page. We're still figuring out how to write small JQuery scripts in the page to do this.
 * Displaying course information – When a course is added to the schedule, we wanted to display its information via popup or tooltip. 
