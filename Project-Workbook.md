@@ -168,52 +168,52 @@ Other Feedback/Suggestions:
 * Course listing - there should be a listing of all the schedule courses on website. This list is given to the administration for approval and faculty and staff will be able view for the semester. 
 
 *Beta Testing Results*
-Error criteria: Dropping of a course and unexpected result as well as mistakes
-## Tasks
-Schedule a CS 211 section at 11 
-- Tester 1
-  Error count: 3
-  Time on task: 20
-NOTES: Unexpecting ghosting effect
+Error criteria: Dropping of a course and unexpected result as well as mistakes  
+## Tasks  
+Schedule a CS 211 section at 11   
+- Tester 1  
+  Error count: 3  
+  Time on task: 20  
+NOTES: Unexpecting ghosting effect  
 
-- Tester 2
-  Error count: 0
-  Time on task: 15
-NOTES: 
+- Tester 2  
+  Error count: 0  
+  Time on task: 15  
+NOTES:   
 
-- Tester 3
-  Error count: 0
-  Time on task: 15
-NOTES: 
+- Tester 3  
+  Error count: 0   
+  Time on task: 15  
+NOTES:   
 
-Schedule a 500 level class on Tuesday/Thursday 
-- Tester 1
-  Error count: 0
-  Time on task: 10
-NOTES: 
+Schedule a 500 level class on Tuesday/Thursday   
+- Tester 1  
+  Error count: 0  
+  Time on task: 10  
+NOTES:   
 
-- Tester 2
-  Error count: 2
-  Time on task: 10
-NOTES: Unexpecting ghosting effect
-
-- Tester 3
-  Error count: 2
-  Time on task: 20
-NOTES: Unexpecting ghosting effect, expected the  15 min intervals for properly setting end times on T/Th
-
-- Clear All 
-- Tester 1
-  Error count: 0
-  Time on task: 2
-NOTES: 
-
-- Tester 2
-  Error count: 0
-  Time on task: 2
-NOTES: 
+- Tester 2  
+  Error count: 2  
+  Time on task: 10  
+NOTES: Unexpecting ghosting effect  
 
 - Tester 3
-  Error count: 3
-  Time on task: 5
+  Error count: 2  
+  Time on task: 20  
+NOTES: Unexpecting ghosting effect, expected the  15 min intervals for properly setting end times on T/Th  
+
+- Clear All   
+- Tester 1  
+  Error count: 0  
+  Time on task: 2  
+NOTES: 
+
+- Tester 2  
+  Error count: 0  
+  Time on task: 2  
+NOTES: 
+
+- Tester 3  
+  Error count: 3  
+  Time on task: 5  
 NOTES: Didn't notice the button quickly
