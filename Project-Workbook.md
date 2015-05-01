@@ -28,6 +28,7 @@ This page has two parts:
 
 ## Use Cases
 * (Tables added here)
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Use Cases/uc1.jpg)
 
 ## Specifications  
 *Functional*  
