@@ -79,7 +79,7 @@ This page has two parts:
 All current aspects of the project drawn in the prototype (weekly grid, drag and drop feature) were correct as required. Suggestions were to add more information to the Courses page. Each course should show the number of sections, the instructor, and etc via table.
 There should be a listing of all the schedule courses on website. This list is given to the administration for approval and faculty and staff will be able view for the semester. 
 
-## Alpha Release Results 
+## Alpha Release 
 
 **State of Project: Layers Completed**
 * Weekly grid display for scheduling course (Monday - Friday)
@@ -95,7 +95,7 @@ There should be a listing of all the schedule courses on website. This list is g
 * Search/Filter – We wanted the user to be able to search and filter out course on the Schedule page. We're still figuring out how to write small JQuery scripts in the page to do this.
 * Displaying course information – When a course is added to the schedule, we wanted to display its information via popup or tooltip. 
 
-## Alpha Release Results
+## Alpha Testing Results
 
 **Tasks to Complete**  
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Alpha%20Release%20Stuff/firsthalf.png)
