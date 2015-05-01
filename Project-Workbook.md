@@ -160,7 +160,7 @@ Other Feedback/Suggestions:
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Beta%20Release%20Stuff/mouseover.png)
 
 * Right Click for course information. For users to edit or remove courses, they would right click.
-* (updated screenshot needed)
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Beta%20Release%20Stuff/rightclick.png)
 
 *State of Project: Goals Not Completed:*  
 * Search/Filter – We wanted the user to be able to search and filter out course on the Schedule page. We're still figuring out how to write small JQuery scripts in the page to do this.
