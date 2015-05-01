@@ -95,7 +95,9 @@ There should be a listing of all the schedule courses on website. This list is g
 * Search/Filter – We wanted the user to be able to search and filter out course on the Schedule page. We're still figuring out how to write small JQuery scripts in the page to do this.
 * Displaying course information – When a course is added to the schedule, we wanted to display its information via popup or tooltip. 
 
-*Tasks to Complete*  
+## Alpha Release Results
+
+**Tasks to Complete**  
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Alpha%20Release%20Stuff/firsthalf.png)
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Alpha%20Release%20Stuff/secondhalf.png)
 
@@ -194,8 +196,9 @@ Lastly, there should be a listing of all the schedule courses on website. This l
 * Course listing - there should be a listing of all the schedule courses on website. This list is given to the administration for approval and faculty and staff will be able view for the semester. 
 
 ## Beta Testing Results
+
 Error criteria: Dropping of a course and unexpected result as well as mistakes  
-**Tasks** 
+**Tasks to Complete** 
 
 *Schedule a CS 211 section at 11* 
   
