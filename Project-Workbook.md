@@ -296,16 +296,16 @@ Here's a chart comparing the Alpha Release to the Beta release. We see that ther
 - They can clear the current schedule being worked on.
 - They right click a course in the schedule to remove it from schedule.
 
-* User can view list of CS courses from "Courses" page*
+* User can view list of CS courses from "Courses" page
 - This is just a reference page.
 
-* User can view list of CS Faculty from "Faculty" page*
+* User can view list of CS Faculty from "Faculty" page
 - This is just a reference page.
 
-* User can view "About" page*
+* User can view "About" page
 - This is for information on the Scheduler tool.
 
-* User can view "Contact" page*
+* User can view "Contact" page
 - This page has our client information for now..
 
 **Client's Feedback**
