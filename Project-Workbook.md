@@ -268,6 +268,7 @@ NOTES:
 NOTES: Didn't notice the button quickly
 
 **Analysis**
+
 Here's a chart comparing the Alpha Release to the Beta release. We see that there's a huge difference between the two testing sessions. All tasks being done were the same, but since the Alpha release, the ways to complete the tasks were change. That is why tasks that took the shortest amount of time during Alpha release took longer during the Beta Release.
 
 **NOTE TO SELF (Amber)**
