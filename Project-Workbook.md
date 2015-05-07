@@ -1,4 +1,4 @@
-**# UIC CS Faculty Scheduler**
+#UIC CS Faculty Scheduler
 
 ## Team Members:
 Bryan Spahr: backend code, SQL, user management logic, classes information logic  
