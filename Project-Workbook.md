@@ -296,6 +296,7 @@ Here's a chart comparing the Alpha Release to the Beta release. We see that ther
 *User can view Scheduler from "Schedule" page*
 
 - They can drag Courses from course list located to the left. Each X00 level course is a different color.
+- They can also filter/search for specific courses vie the Search bar.
 - Once a course is drop on calendar, it is automatically save.
 - They can switch from Fall and Spring Semester with automatically saved work with "Switch Semester" button.
 - They can clear the current schedule being worked on.
