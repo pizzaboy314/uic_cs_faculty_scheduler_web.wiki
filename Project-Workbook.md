@@ -46,6 +46,7 @@ This page has two parts:
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Use Cases/uc8.png)
 
 ## Specifications  
+
 *Functional*  
 * Web application  
 * Easy to use menu on every page  
@@ -68,6 +69,10 @@ This page has two parts:
 **Scenarios**
 
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Specs/spec1.png)
+
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Specs/spec2.png)
+
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Specs/spec3.png)
 
 ## Individual and Group Prototypes
 **Bryan's**
@@ -275,10 +280,14 @@ NOTES: Didn't notice the button quickly
 
 Here's a chart comparing the Alpha Release to the Beta release. We see that there's a huge difference between the two testing sessions. All tasks being done were the same, but since the Alpha release, the ways to complete the tasks were change. That is why tasks that took the shortest amount of time during Alpha release took longer during the Beta Release.
 
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Specs/CompareResults.png)
+
 **NOTE TO SELF (Amber)**
 - Add chart comparing Alpha/Beta
 - Specifications update
 
 ## Public Release
+
+**Client's Feedback**
 
 
