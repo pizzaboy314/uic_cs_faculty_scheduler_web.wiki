@@ -288,6 +288,25 @@ Here's a chart comparing the Alpha Release to the Beta release. We see that ther
 ## Public Release
 
 **Current State of Interface**
+*What's Completed:*
+* User can view Scheduler from "Schedule" page
+- They can drag Courses from course list located to the left. Each X00 level course is a different color.
+- Once a course is drop on calendar, it is automatically save.
+- They can switch from Fall and Spring Semester with automatically saved work with "Switch Semester" button.
+- They can clear the current schedule being worked on.
+- They right click a course in the schedule to remove it from schedule.
+
+* User can view list of CS courses from "Courses" page*
+- This is just a reference page.
+
+* User can view list of CS Faculty from "Faculty" page*
+- This is just a reference page.
+
+* User can view "About" page*
+- This is for information on the Scheduler tool.
+
+* User can view "Contact" page*
+- This page has our client information for now..
 
 **Client's Feedback**
 
