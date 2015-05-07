@@ -1,3 +1,5 @@
+**# UIC CS Faculty Scheduler**
+
 ## Team Members:
 Bryan Spahr: backend code, SQL, user management logic, classes information logic  
 Shanon Mathai: frontend code, web/form layout  
