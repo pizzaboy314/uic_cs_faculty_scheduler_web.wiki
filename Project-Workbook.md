@@ -282,12 +282,12 @@ Here's a chart comparing the Alpha Release to the Beta release. We see that ther
 
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Specs/CompareResults.png)
 
-**NOTE TO SELF (Amber)**
-- Add chart comparing Alpha/Beta
-- Specifications update
-
 ## Public Release
 
+**Current State of Interface**
+
 **Client's Feedback**
+
+**Live Demo**
 
 
