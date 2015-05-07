@@ -215,6 +215,7 @@ Lastly, there should be a listing of all the schedule courses on website. This l
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Beta%20Release%20Stuff/mouseover.png)
 
 * Right Click for course information. For users to edit or remove courses, they would right click.
+
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Beta%20Release%20Stuff/rightclick.png)
 
 **State of Project: Goals Not Completed:**  
