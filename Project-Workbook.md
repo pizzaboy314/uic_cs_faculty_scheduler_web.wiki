@@ -180,6 +180,7 @@ Other Feedback/Suggestions:
 * Add search icon on filter (magnifying glass)
 
 **Client Feedback/Suggestions:**
+
 All current aspects of the project completed are done correctly (weekly grid, drag and drop feature). Suggestions were to add more information to the Courses page(see below). Each course should show the number of sections, the instructor, and etc.
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Beta%20Release%20Stuff/courses.png) 
 Another suggestion was to display course information on courses dragged into the schedule via popout or tooltip (i.e. displaying the course name, credit hours, instructor, etc.).
