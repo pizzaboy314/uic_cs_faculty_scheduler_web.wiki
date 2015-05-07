@@ -65,6 +65,10 @@ This page has two parts:
 * Java with Spring for backend  
 * May be hosted on another server  
 
+**Scenarios**
+
+![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Specs/spec1.png)
+
 ## Individual and Group Prototypes
 **Bryan's**
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Prototypes/Individual/IMG_3612.JPG)
