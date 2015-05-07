@@ -3,10 +3,10 @@ Bryan Spahr: backend code, SQL, user management logic, classes information logic
 Shanon Mathai: frontend code, web/form layout  
 Amber Moore: frontend code, calendar implementation  
 
-## Client: 
+## Client 
   Professor Troy, who in charge of choosing which CS professors teach each class every semester for the following semester. We chose this project as a potentially viable solution to this manual task by choosing professors using a web application. Bryan did some undergraduate research the previous semester by writing a Java GUI application to attempt to schedule CS professors for their respective classes. This semester’s web application will be a fulfillment of that project by making a fully functional web application that will accomplish all of Professor Troy’s needs.   
 
-## Requirements:
+## Requirements
 *User Page*  
 * Every instructor will have a user page containing their data  
 * Every instructor will be able to edit their own data, with Troy as super admin  
@@ -151,7 +151,7 @@ Change the color of the UIC logo (the home button) to a less saturated color so 
 To complete the second task, the user needed to single a course and drag it to its proper slot.  
 ![](https://raw.githubusercontent.com/pizzaboy314/uic_cs_faculty_scheduler_web/master/wiki/Alpha%20Release%20Stuff/SingleClickAddCourse.png)
 
-Analysis:  
+Analysis:
 No users found it easy to this task because there were no instructions on how to complete it. After knowing how to use it, users didn’t find it useful and prefer the single click to do something else, like pop out course information.
 
 Feedback/Suggestions:  
@@ -276,7 +276,7 @@ NOTES:
   Time on task: 5  
 NOTES: Didn't notice the button quickly
 
-**Analysis**
+**Results/Analysis**
 
 Here's a chart comparing the Alpha Release to the Beta release. We see that there's a huge difference between the two testing sessions. All tasks being done were the same, but since the Alpha release, the ways to complete the tasks were change. That is why tasks that took the shortest amount of time during Alpha release took longer during the Beta Release.
 
