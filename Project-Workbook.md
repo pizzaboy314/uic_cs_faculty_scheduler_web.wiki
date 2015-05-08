@@ -320,7 +320,9 @@ Here's a chart comparing the Alpha Release to the Beta release. We see that ther
 
 For details, see live demo.
 
-**Client's Feedback**
+**Client's Feedback**   
+
+coming soon
 
 **Live Demo**   
 
