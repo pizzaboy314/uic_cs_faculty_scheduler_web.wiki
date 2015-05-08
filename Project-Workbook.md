@@ -5,6 +5,8 @@
 **Shanon Mathai**: Head Developer, frontend code, web/form layout  
 **Amber Moore**: Project Manager, frontend code, calendar implementation  
 
+Demo Video: [here](https://youtu.be/HEwfGPOY19Y)
+
 ## Client 
   Professor Troy, who in charge of choosing which CS professors teach each class every semester for the following semester. We chose this project as a potentially viable solution to this manual task by choosing professors using a web application. Bryan did some undergraduate research the previous semester by writing a Java GUI application to attempt to schedule CS professors for their respective classes. This semester’s web application will be a fulfillment of that project by making a fully functional web application that will accomplish all of Professor Troy’s needs.   
 
