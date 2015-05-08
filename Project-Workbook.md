@@ -322,7 +322,36 @@ For details, see live demo.
 
 **Client's Feedback**   
 
-coming soon
+*What do you think of the overall design of the website?*
+
+The overall design was similar to a Google Calendar layout, which makes lots of sense for this project.   Following that layout design was smart because anyone who was familiar with Google Calendar (or similar calendar programs) should be able to use the application with a very small learning curve.
+
+*Do you like the color scheme? (I.e. no highly saturated colors)*
+
+Color schemes seems to work well.  The color scheme was used to highlight the data at various level.  Being able to identify the various levels of data was a requirement for the application and the use of colors was a good solution to that issue.
+
+*Is there too much of a learning curve? (Easy, Medium, Hard to use)*
+
+Not much learning as the program follows design from other well-know applications
+Is there enough error recovery option? Does it minimize error possibility? (Undo-options, Save-option)
+Perhaps not.  I don’t recall an undo-option.  The information is automatically saved to the back-end database.  Note, the application should not have many error recovery requirements.  So we didn’t discuss this with the team.  
+
+*Is there anything missing?*
+
+A better way of identifying multiple sections of the same course versus multiple meeting times for a single section of a course is my biggest “want-list” item.   There is a basic way of doing this, but a more intuitive/clever manner would be nice.   Not sure that I know what this better way would be.
+
+*Is there anything missing? (Cont.)*
+
+A better way to connect the faculty with the courses would be nice.
+A way to show only specific subsets of the courses would be nice.  Of course this is also asking for a way to define any number of subsets, which makes the request a bit more complicated.  
+
+*Is there anything that should be remove and/or changed?*
+
+There was an issue with the move that needed to be resolved.  I know they were working on this and was hoping to resolve it between the time I last demoed the application and now. 
+
+*Additional Feedback:*
+
+Overall I thought the project was good.  The drag and drop feature was a nice idea.  I would never have thought of that myself.
 
 **Live Demo**   
 
