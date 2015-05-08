@@ -6,6 +6,7 @@
 **Amber Moore**: Project Manager, frontend code, calendar implementation   
 
 [Live Demo](http://lug.cs.uic.edu:8091/schedapp/) 
+This will not work after Saturday May 9, 2015.
 
 ## Client 
   Professor Troy, who in charge of choosing which CS professors teach each class every semester for the following semester. We chose this project as a potentially viable solution to this manual task by choosing professors using a web application. Bryan did some undergraduate research the previous semester by writing a Java GUI application to attempt to schedule CS professors for their respective classes. This semester’s web application will be a fulfillment of that project by making a fully functional web application that will accomplish all of Professor Troy’s needs.   
@@ -334,8 +335,10 @@ Color schemes seems to work well.  The color scheme was used to highlight the da
 
 *Is there too much of a learning curve? (Easy, Medium, Hard to use)*
 
-Not much learning as the program follows design from other well-know applications
-Is there enough error recovery option? Does it minimize error possibility? (Undo-options, Save-option)
+Not much learning as the program follows design from other well-know applications.
+
+*Is there enough error recovery option? Does it minimize error possibility? (Undo-options, Save-option)*
+
 Perhaps not.  I don’t recall an undo-option.  The information is automatically saved to the back-end database.  Note, the application should not have many error recovery requirements.  So we didn’t discuss this with the team.  
 
 *Is there anything missing?*
